@@ -60,7 +60,7 @@ the base APK's bundle. Plain or merged APKs are accepted as well.
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.1](https://github.com/ffejhog/ffejhog_morphe_patches/releases/tag/v1.0.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+> **[v1.0.2-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/releases/tag/v1.0.2-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
 <details open>
 <summary>📦 Bluesky&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
 <br>
@@ -69,8 +69,8 @@ the base APK's bundle. Plain or merged APKs are accepted as well.
 
 **🎯 Supported versions:**
 
-| 1.137.0 |
-| :---: |
+| 1.139.1 | 1.137.0 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|

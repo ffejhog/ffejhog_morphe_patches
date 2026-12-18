@@ -1,3 +1,9 @@
+## [1.0.2-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/compare/v1.0.1...v1.0.2-dev.1) (2026-12-18)
+
+### 🐛 Bug Fixes
+
+* Disable Expo OTA updates and support Bluesky 1.139.1 ([1a52b92](https://github.com/ffejhog/ffejhog_morphe_patches/commit/1a52b92fe9b7f667a7815170134fafd74bfcae48))
+
 ## [1.0.1](https://github.com/ffejhog/ffejhog_morphe_patches/compare/v1.0.0...v1.0.1) (2026-11-04)
 
 ### 🐛 Bug Fixes
