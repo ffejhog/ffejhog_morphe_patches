@@ -69,9 +69,9 @@ gate bypass if you want this behavior.
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.2-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/releases/tag/v1.0.2-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;1 patches total
+> **[v1.1.0-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/releases/tag/v1.1.0-dev.1)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;2 patches total
 <details open>
-<summary>📦 Bluesky&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<summary>📦 Bluesky&nbsp;&nbsp;•&nbsp;&nbsp;2 patches</summary>
 <br>
 
 **Package name:** `xyz.blueskyweb.app`
@@ -83,6 +83,7 @@ gate bypass if you want this behavior.
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
+| [Bypass adult content restrictions](#bypass-adult-content-restrictions) | Shows content and profiles labelled Adult Content without hiding or warnings. Other moderation labels are unchanged. |  |
 | [Bypass age verification gate](#bypass-age-verification-gate) | Removes the full-screen age verification wall that blocks the app in regions requiring age assurance. Content restrictions for unverified users are unchanged. |  |
 
 </details>

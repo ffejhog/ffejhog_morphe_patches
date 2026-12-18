@@ -1,3 +1,9 @@
+## [1.1.0-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/compare/v1.0.2-dev.1...v1.1.0-dev.1) (2026-12-18)
+
+### ✨ New Features
+
+* Add optional adult content bypass patch ([cf55cca](https://github.com/ffejhog/ffejhog_morphe_patches/commit/cf55cca6e1d69ca6972d0e19c596e54442d9fffc))
+
 ## [1.0.2-dev.1](https://github.com/ffejhog/ffejhog_morphe_patches/compare/v1.0.1...v1.0.2-dev.1) (2026-12-18)
 
 ### 🐛 Bug Fixes
