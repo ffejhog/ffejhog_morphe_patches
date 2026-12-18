@@ -57,6 +57,15 @@ the base APK's bundle. Plain or merged APKs are accepted as well.
 > Always patch from the installed app or a fresh APK / APKM download. This is a Manager
 > limitation, not a patch bug.
 
+### Bypass adult content restrictions (optional, off by default)
+
+Bluesky's moderation decides `addLabel()` checks `adultContentEnabled` from the age-restricted
+moderation preferences and forces labels flagged `adult` (`porn`, `sexual`, etc.) to `hide` with
+`noOverride`, so adult-labeled posts and profiles are hidden or cannot be opened from their
+warning. This optional patch makes `addLabel()` take its existing `ignore` path for those
+adult-flagged labels only; other moderation labels are unchanged. Enable it alongside the age
+gate bypass if you want this behavior.
+
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
